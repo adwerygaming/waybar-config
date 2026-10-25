@@ -97,28 +97,31 @@ window#waybar.empty #window {
     padding: 2 2px;
     margin: 0 2px;
     /* background-color: @bg-color-tray; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #clock {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-0; */
-    color: @fg-color;
+    color: @bg-color;
 }
 
 #backlight {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-3; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #battery {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-4; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #battery.charging {
@@ -145,7 +148,8 @@ window#waybar.empty #window {
 #custom-bat0.charging {
     padding: 0 2px;
     margin: 0 4px;
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
     background-color: @bg-color-10;
 }
 #custom-bat0.warning:not(.charging):not(.full) {
@@ -166,42 +170,54 @@ window#waybar.empty #window {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-6; */
-    color: @fg-color;
+    color: @bg-color;
+    /* color: @bg-color; */
 }
 
 #bluetooth {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-6; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #pulseaudio {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-12; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #cpu {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-13; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #disk {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-13; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
 }
 
 #memory {
     padding: 0 2px;
     margin: 0 4px;
     /* background-color: @bg-color-5; */
-    color: @fg-color;
+    /* color: @fg-color; */
+    color: @bg-color;
+}
+
+#custom-asus-profile,
+#custom-fans,
+#temperature {
+    color: @bg-color;
 }
 
 label:focus {

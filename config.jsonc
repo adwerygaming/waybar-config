@@ -13,13 +13,13 @@
         "tooltip": true
     },
 
-    "custom/asus-profile": {
-        "exec": "~/.config/waybar/modules/asus-profile.sh",
-        "return-type": "json",
-        "interval": 5,
-        "on-click": "~/.config/waybar/modules/asus-profile.sh cycle",
-        "signal": 8
-    },
+    // "custom/asus-profile": {
+    //     "exec": "~/.config/waybar/modules/asus-profile.sh",
+    //     "return-type": "json",
+    //     "interval": 5,
+    //     "on-click": "~/.config/waybar/modules/asus-profile.sh cycle",
+    //     "signal": 8
+    // },
 
     "custom/fans": {
         "exec": "~/.config/waybar/modules/fan-speed.sh",
