@@ -9,8 +9,7 @@
     "tray": {
         "icon-size": 18,
         "spacing": 10,
-        "show-passive-items": true,
-        "tooltip": true
+        "show-passive-items": true
     },
 
     // "custom/asus-profile": {
@@ -50,7 +49,6 @@
     },
 
     "hyprland/workspaces": {
-        "disable-scroll": false,
         "all-outputs": true,
         "format": "{name}"
     },
@@ -60,7 +58,7 @@
 		"modules": [
 			"cpu",
             "temperature",
-            "custom/asus-profile",
+            // "custom/asus-profile",
             "custom/fans",
 			"memory",
 			"disk"
@@ -112,7 +110,6 @@
         "interval": 1,
         "format": "  {usage}%",
         "tooltip": true,
-        "tooltip-format": "CPU: {usage}% | {avg_frequency}Ghz",
         "states": {
             "warning": 60,
             "critical": 80
@@ -133,7 +130,6 @@
 
     "memory": {
         "interval": 1,
-        // "format": "  {used} GiB",
         "format": "  {used} GiB",
         "tooltip": true,
         "tooltip-format": "Memory: {}% | {used} / {total} GiB",
@@ -233,7 +229,6 @@
         "format-connected": "  {device_alias}",
         "format-on": "",
         "format-off": "",
-        "interval": 30,
         "tooltip": true,
         "tooltip-format": "Connected to {device_alias}",
         "format-icons": {
