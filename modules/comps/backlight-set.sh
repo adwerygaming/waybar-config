@@ -26,3 +26,5 @@ case "$action" in
         exit 1
         ;;
 esac
+
+qs ipc -p ~/.config/hypr/scripts/workspace-osd.qml call osd showBrightness >/dev/null 2>&1 &

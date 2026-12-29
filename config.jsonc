@@ -4,7 +4,7 @@
     "position": "top",
     "modules-left": ["hyprland/workspaces", "custom/window"],
     "modules-center": ["clock"],
-    "modules-right": ["network", "group/hardware", "bluetooth","pulseaudio", "custom/backlight", "battery", "custom/wattusage", "tray", "custom/notification"],
+    "modules-right": ["network", "group/hardware", "bluetooth","pulseaudio", "custom/backlight", "battery", "custom/wattusage", "tray", "custom/control-panel"],
 
     "tray": {
         "icon-size": 18,
@@ -25,6 +25,23 @@
         "return-type": "json",
         "interval": 2,
         "tooltip": true
+    },
+
+    "custom/control-panel": {
+        "tooltip": false,
+        "format": "{icon}  ",
+        "format-icons": {
+            "notification": "<span foreground='red'><sup></sup></span>",
+            "none": "",
+            "dnd-notification": "<span foreground='red'><sup></sup></span>",
+            "dnd-none": ""
+        },
+        "return-type": "json",
+        "exec": "~/.config/waybar/modules/control-panel-status.sh",
+        "signal": 9,
+        "on-click": "qs ipc -p ~/.config/hypr/scripts/control-panel/shell.qml call panel toggle",
+        "on-click-right": "qs ipc -p ~/.config/hypr/scripts/control-panel/shell.qml call panel toggleDnd",
+        "escape": true
     },
 
     "custom/notification": {

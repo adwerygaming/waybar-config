@@ -87,6 +87,7 @@ tooltip label {
 
 #custom-fans,
 #temperature,
+#custom-control-panel,
 #custom-notification {
     color: @fg-color;
 }
