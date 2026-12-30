@@ -85,9 +85,19 @@ tooltip label {
     color: @fg-color;
 }
 
+#custom-quick-settings,
+#custom-control-panel {
+    padding: 0 8px;
+    margin: 0 2px;
+    color: @fg-color;
+}
+
+#custom-control-panel {
+    margin-right: 6px;
+}
+
 #custom-fans,
 #temperature,
-#custom-control-panel,
 #custom-notification {
     color: @fg-color;
 }
