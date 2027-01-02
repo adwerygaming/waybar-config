@@ -5,7 +5,7 @@ icon="";
 percentage="";
 
 if [ "$brightness" -ge 50 ]; then
-    icon=""
+    percentage=" $brightness%"
 fi
 
 if [ "$brightness" -lt 99 ]; then

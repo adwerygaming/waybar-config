@@ -4,7 +4,7 @@
     "position": "top",
     "modules-left": ["hyprland/workspaces", "custom/window"],
     "modules-center": ["clock"],
-    "modules-right": [ "bluetooth", "pulseaudio", "custom/backlight", "battery", "custom/wattusage", "tray", "custom/quick-settings", "custom/control-panel"],
+    "modules-right": ["cpu", "network", "bluetooth", "pulseaudio", "custom/backlight", "battery", "custom/wattusage", "tray", "custom/quick-settings", "custom/control-panel"],
 
     "tray": {
         "icon-size": 18,
@@ -80,12 +80,12 @@
     "group/hardware": {
 		"orientation": "horizontal",
 		"modules": [
-			"cpu",
-            "temperature",
+			"cpu"
+            // "temperature",
             // "custom/asus-profile",
-            "custom/fans",
-			"memory",
-			"disk"
+            // "custom/fans",
+			// "memory",
+			// "disk"
 		]
 	},
 
@@ -213,14 +213,12 @@
         "interval": 1,
         "format": "",
         "tooltip": true,
-        "tooltip-format": "{ifname} / {ipaddr}/{cidr}",
         "tooltip-format-ethernet": "󰈀 Connected to Ethernet.\n{ifname} / {ipaddr}/{cidr}",
         "tooltip-format-wifi": "  Connected to {essid} ({frequency}Ghz)\n{ifname} / {ipaddr}/{cidr} - ({signalStrength}%)",
-        "format-wifi": "  {essid}   {bandwidthDownBytes}  {bandwidthUpBytes}",
-        "format-ethernet": "󰈀 {ipaddr}   {bandwidthDownBytes}  {bandwidthUpBytes}",
-        "format-linked": "󰈀  No IP  {bandwidthDownBytes}  {bandwidthUpBytes}",
-        "format-disconnected": "Not Connected :(",
-        "format-alt": "{ifname}: {ipaddr}/{cidr}"
+        "format-wifi": "  {essid}",
+        "format-ethernet": "󰈀 {ipaddr}/{cidr} ({ifname})",
+        "format-linked": "󰈀  No IP",
+        "format-disconnected": "Not Connected :("
     },
 
     "pulseaudio": {
