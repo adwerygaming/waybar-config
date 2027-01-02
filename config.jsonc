@@ -4,7 +4,7 @@
     "position": "top",
     "modules-left": ["hyprland/workspaces", "custom/window"],
     "modules-center": ["clock"],
-    "modules-right": ["network", "group/hardware", "bluetooth","pulseaudio", "custom/backlight", "battery", "custom/wattusage", "tray", "custom/quick-settings", "custom/control-panel"],
+    "modules-right": [ "bluetooth", "pulseaudio", "custom/backlight", "battery", "custom/wattusage", "tray", "custom/quick-settings", "custom/control-panel"],
 
     "tray": {
         "icon-size": 18,
